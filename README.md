@@ -22,7 +22,7 @@
 
 <div align="center">
   <img src="https://img.shields.io/badge/Releases_shipped-100+-7C3AED?style=flat-square" alt="100+ releases" />
-  <img src="https://img.shields.io/badge/Automated_tests-4,000+-7C3AED?style=flat-square" alt="4,000+ tests" />
+  <img src="https://img.shields.io/badge/Corteksa_automated_tests-4,000+-7C3AED?style=flat-square" alt="4,000+ automated tests on Corteksa" />
   <img src="https://img.shields.io/badge/Apps_on_Google_Play-4-7C3AED?style=flat-square" alt="4 apps on Google Play" />
   <img src="https://img.shields.io/badge/Open_to-Mobile_%C2%B7_AI_%C2%B7_Solutions_roles-1e3a8a?style=flat-square" alt="Open to roles" />
 </div>
@@ -38,7 +38,7 @@ I build mobile and AI products end to end, from the first brief to the store rel
 - 🔌 **Real-time and integrations:** WebSocket messaging across WhatsApp, Instagram, Messenger and TikTok, plus Gmail, Outlook and IMAP email
 - 📴 **Offline-first:** a durable outbox with ordering, backoff, crash recovery and idempotency keys, so nothing is lost or sent twice
 - 🔐 **Security:** encrypted token storage (Keychain, Android Keystore), single-flight token refresh, role-based permissions
-- 🧪 **Quality:** 4,000+ unit, widget and BLoC tests, and one CI/CD pipeline that ships both platforms
+- 🧪 **Quality:** 4,000+ unit, widget and BLoC tests on Corteksa, and one CI/CD pipeline that ships both platforms
 - 🌍 **Built for the region:** Arabic (full RTL), English and Turkish as a first-class concern, not a retrofit
 
 ---
