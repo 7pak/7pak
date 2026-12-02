@@ -27,6 +27,6 @@
   <g class="in" style="animation-delay:360ms">
     <circle cx="30" cy="140" r="3" fill="#7C3AED"/>
     <text x="44" y="144" class="k">Followers</text>
-    <text x="395" y="144" class="v" text-anchor="end">4</text>
+    <text x="395" y="144" class="v" text-anchor="end">3</text>
   </g>
 </svg>
